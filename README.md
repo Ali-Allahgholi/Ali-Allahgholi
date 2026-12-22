@@ -15,7 +15,7 @@
   </a>
 </p>
 
-<img src="./assets/metro-stack.svg" width="100%" alt="Tech stack: HTML, CSS, JavaScript, TypeScript, React.js, Go, Tailwind, Bootstrap, jQuery, Alpine.js, MySQL, PostgreSQL, Redis, Linux, Docker, Nginx, Shell, Git, GitLab, Grafana, Prometheus" />
+<img src="./assets/metro-stack.svg" width="100%" alt="Tech stack: HTML, CSS, JavaScript, TypeScript, React.js, Go, Tailwind, Bootstrap, jQuery, Alpine.js, MySQL, PostgreSQL, Redis, Linux, Docker, Nginx, Shell, Git, GitLab" />
 
 <img src="./assets/metro-log.svg" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 
